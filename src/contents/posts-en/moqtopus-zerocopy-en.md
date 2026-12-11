@@ -2,7 +2,7 @@
 title: Zero-Copy Didn't Make Moqtopus Faster
 date: 2026-12-11
 category: Computer
-description: How Moqtopus uses MsQuic's app-owned buffers
+description: How I cut memory copying by 74% and nearly doubled peak RSS
 ogp: moqtopus-zerocopy-en
 ---
 
