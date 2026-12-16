@@ -188,7 +188,23 @@ blockquote {
   }
 }
 
+.stadium-figures {
+  display: grid;
+  grid-template-columns: 1fr 1.78fr;
+  gap: 1rem;
+  align-items: center;
+
+  > img {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
 @media screen and (max-width: 700px) {
+  .stadium-figures {
+    grid-template-columns: 1fr;
+  }
+
   body,html {
     font-size: 13px;
     font-weight: 400;
