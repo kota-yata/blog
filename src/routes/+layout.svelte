@@ -4,12 +4,17 @@
   import '../styles/katex.min.css';
   import { dev } from '$app/environment';
 
+  import { page } from '$app/stores';
+
+  $: rssPath = $page.url.pathname.split('/')[1] === 'en' ? '/en/rss.xml' : '/rss.xml';
+
   const analyticsSrc = dev
     ? 'https://va.vercel-scripts.com/v1/script.debug.js'
     : '/_vercel/insights/script.js';
 </script>
 
 <svelte:head>
+  <link rel="alternate" type="application/rss+xml" href={rssPath} />
   <script defer src={analyticsSrc}></script>
 </svelte:head>
 

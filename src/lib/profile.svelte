@@ -5,7 +5,7 @@
     { image: '/twitter.svg', link: 'https://twitter.com/kota_yata' },
     { image: '/speakerdeck.svg', link: 'https://speakerdeck.com/kota_yata/' },
     // { image: '/spotify.svg', link: 'https://open.spotify.com/user/jgm80x9h1j84hnk4nv3hozlaf' }
-    { image: '/rss.svg', link: '/rss.xml' }
+    { image: '/rss.svg', link: lang === 'en' ? '/en/rss.xml' : '/rss.xml' }
   ];
 </script>
 
